@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minotaurconqueror.github.io/hunger-extraction-helper/sitemap.xml
